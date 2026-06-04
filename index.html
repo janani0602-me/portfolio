@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Janani - Frontend Developer Portfolio. Crafting digital experiences with modern web technologies.">
+  <meta name="author" content="Janani">
+  <title>Janani | Frontend Developer Portfolio</title>
+  <!-- Google Fonts: Modern clean typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 (free icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container nav-container">
+    <div class="logo">&lt;Janani/&gt;</div>
+    <div class="menu-toggle" id="mobile-menu">
+      <i class="fas fa-bars"></i>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-content reveal">
+      <h1>Crafting digital <span class="accent-text">experiences</span></h1>
+      <p class="hero-glow">Frontend Developer with passion for interactive design, clean UI & flawless performance.</p>
+      <div class="btn-group">
+        <a href="#projects" class="btn btn-primary">✨ View Work</a>
+        <a href="#contact" class="btn btn-outline">📩 Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title reveal">About Me</h2>
+      <div class="about-card reveal">
+        <p>Hi, I'm Janani — an aspiring frontend developer who loves building responsive and visually appealing websites. I love turning complex ideas into smooth, accessible web applications. I have experience in HTML, CSS, and Java script, I create interfaces that users love through projects and internships.</p>
+        <p>✨ I believe in writing clean code, dark mode aesthetics, and micro-interactions that delight. Outside coding, I contribute to open-source and explore 3D web design.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title reveal">Tech Arsenal</h2>
+      <div class="skills-grid reveal">
+        <div class="skill-item"><i class="fab fa-react"></i> React.js</div>
+        <div class="skill-item"><i class="fab fa-js"></i> JavaScript/TS</div>
+        <div class="skill-item"><i class="fab fa-html5"></i> HTML5/CSS3</div>
+        <div class="skill-item"><i class="fab fa-git-alt"></i> Git/Github</div>
+        <div class="skill-item"><i class="fab fa-figma"></i> Figma</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">Featured Projects</h2>
+      <div class="projects-grid" id="projects-grid">
+        <!-- Project cards will be dynamically injected via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Let's Connect</h2>
+      <div class="contact-form reveal">
+        <form id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Email address" required>
+          </div>
+          <div class="form-group">
+            <textarea rows="5" id="message" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit"><i class="fas fa-paper-plane"></i> Send Message</button>
+          <div class="form-message" id="formFeedback"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="social-links">
+      <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" aria-label="CodePen"><i class="fab fa-codepen"></i></a>
+    </div>
+    <p>© 2025 Janani — Built with HTML/CSS/JS & neon vibes ✨</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
